@@ -1,0 +1,808 @@
+import type { Alert } from "./types";
+
+export const ALERTS: Alert[] = [
+  {
+    id: "alt-001",
+    title: "China tightens export controls on rare earth magnets and processing technology",
+    country: "China",
+    region: "Asia-Pacific",
+    category: "Export Controls",
+    publicationDate: "2026-07-18T09:15:00Z",
+    sourceName: "Reuters",
+    sourceLogo: "R",
+    sourceUrl: "https://www.reuters.com/",
+    status: "New",
+    impactLevel: "High",
+    confidence: "High",
+    summary: [
+      "China's Ministry of Commerce added seven rare earth elements to the export control list, effective immediately.",
+      "Licences are now required for shipments of neodymium, dysprosium, terbium and related magnet assemblies.",
+      "The measure extends prior controls introduced in 2023 and 2024 on gallium, germanium and graphite.",
+      "Foreign buyers must disclose end use and end user, with case-by-case approval timelines of up to 45 days.",
+      "China accounts for roughly 90% of global refined rare-earth output and heavy rare-earth processing.",
+      "Analysts expect supply disruption and price increases for MRI magnets, motors and precision electronics.",
+    ],
+    impactAreas: [
+      {
+        area: "Medical Imaging",
+        evidence: "Reasonable inference",
+        note: "MRI systems require high-field superconducting or permanent magnets; rare-earth magnets are used in gradient coils and ancillary motors.",
+      },
+      {
+        area: "Rare Earth Materials",
+        evidence: "Direct evidence",
+        note: "The regulation directly restricts the very inputs used in high-performance magnet assemblies.",
+      },
+      {
+        area: "Supply Chain",
+        evidence: "Reasonable inference",
+        note: "Public Siemens Healthineers reporting flags concentration risk on critical raw materials from a single country.",
+      },
+      {
+        area: "Procurement",
+        evidence: "Reasonable inference",
+        note: "Longer lead times and licence processing may force procurement to qualify secondary suppliers.",
+      },
+      {
+        area: "Manufacturing",
+        evidence: "Reasonable inference",
+        note: "MRI and CT production lines in Germany, China and the US could face component allocation.",
+      },
+    ],
+    reasoning: [
+      "Siemens Healthineers publicly manufactures MRI systems, which depend on high-performance magnetic components.",
+      "The 2024 Annual Report identifies concentration of rare-earth supply as a material sourcing risk.",
+      "Public investor materials cite MRI and Advanced Therapies as strategic growth areas exposed to component availability.",
+      "China is disclosed as both a major manufacturing footprint and a large end market, increasing bidirectional exposure.",
+    ],
+    executiveMessage:
+      "High potential impact. Export licences on rare-earth magnets could constrain MRI component supply and pressure margins. Procurement and Government Affairs should engage immediately.",
+    impactRationale:
+      "Direct linkage between the restricted materials and the magnetic components used in publicly disclosed Siemens Healthineers product lines.",
+    confidenceRationale:
+      "High confidence: the regulation names the exact materials, and Siemens Healthineers publicly documents dependency on high-performance magnets and rare-earth supply concentration.",
+    stakeholders: [
+      "Procurement",
+      "Global Supply Chain",
+      "Manufacturing",
+      "Government Affairs",
+      "Business Unit Leadership",
+      "Executive Leadership",
+    ],
+    recommendedActions: [
+      "Contact Procurement to map exposure across MRI, CT and Varian product lines.",
+      "Review supplier exposure and initiate qualification of alternative rare-earth sources.",
+      "Escalate to Executive Leadership for strategic sourcing review.",
+      "Coordinate with Government Affairs on licence application posture.",
+    ],
+    flagged: true,
+  },
+  {
+    id: "alt-002",
+    title: "US Commerce Department expands export controls on advanced AI chips and lithography",
+    country: "United States",
+    region: "North America",
+    category: "Export Controls",
+    publicationDate: "2026-07-16T14:00:00Z",
+    sourceName: "Bureau of Industry and Security",
+    sourceLogo: "B",
+    sourceUrl: "https://www.bis.doc.gov/",
+    status: "Under Review",
+    impactLevel: "Medium",
+    confidence: "Medium",
+    summary: [
+      "BIS published an interim final rule expanding controls on advanced semiconductors and lithography equipment.",
+      "The rule adds new entities to the Entity List and tightens the Foreign Direct Product Rule.",
+      "Controls cover GPUs above a defined compute threshold and advanced packaging technology.",
+      "Medical imaging AI accelerators are not explicitly named, but overlap on general-purpose GPUs is possible.",
+      "Compliance obligations extend to non-US manufacturers using US-origin technology or design tools.",
+      "Public comment window is open for 60 days before final rule adoption.",
+    ],
+    impactAreas: [
+      {
+        area: "Semiconductors",
+        evidence: "Direct evidence",
+        note: "The regulation directly restricts advanced compute silicon that is broadly used in AI workloads.",
+      },
+      {
+        area: "Digital Health",
+        evidence: "Reasonable inference",
+        note: "Siemens Healthineers publicly promotes AI-Rad Companion and other AI-driven imaging services that rely on high-performance compute.",
+      },
+      {
+        area: "Diagnostics",
+        evidence: "Reasonable inference",
+        note: "AI-assisted diagnostic workflows may depend on GPU classes potentially affected by the new thresholds.",
+      },
+      {
+        area: "Research & Development",
+        evidence: "Reasonable inference",
+        note: "R&D environments training medical AI models could face procurement constraints for high-end accelerators.",
+      },
+      {
+        area: "International Trade",
+        evidence: "Direct evidence",
+        note: "The Foreign Direct Product Rule adjustment affects cross-border shipments involving US technology.",
+      },
+    ],
+    reasoning: [
+      "Siemens Healthineers publicly markets AI-powered imaging and diagnostics products.",
+      "The 2024 Sustainability Report and investor materials cite digital and AI as strategic growth vectors.",
+      "The rule text does not explicitly target medical devices, but compute-tier thresholds could catch training clusters.",
+      "China-market operations disclosed in annual reports could see indirect effects on service delivery.",
+    ],
+    executiveMessage:
+      "Moderate potential impact. Continued monitoring recommended because additional restrictions on AI accelerators could affect Digital Health R&D and cross-border delivery of AI-enabled products.",
+    impactRationale:
+      "Rule directly targets categories of hardware that overlap with those used in modern medical AI, though not medical-device specific.",
+    confidenceRationale:
+      "Medium confidence: the connection to AI accelerators is clear, but public disclosures do not name specific GPU models used across the Siemens Healthineers portfolio.",
+    stakeholders: [
+      "Procurement",
+      "Regulatory Affairs",
+      "Compliance",
+      "Legal",
+      "Government Affairs",
+      "Business Unit Leadership",
+    ],
+    recommendedActions: [
+      "Assess regulatory implications with Legal and Compliance.",
+      "Coordinate with Procurement on GPU roadmap contingency.",
+      "File public comment via Government Affairs during the 60-day window.",
+      "Continue monitoring the final rule.",
+    ],
+  },
+  {
+    id: "alt-003",
+    title: "EU Medical Device Regulation transition periods extended for legacy Class III devices",
+    country: "European Union",
+    region: "Europe",
+    category: "Medical Device Regulation",
+    publicationDate: "2026-07-15T08:30:00Z",
+    sourceName: "European Commission",
+    sourceLogo: "E",
+    sourceUrl: "https://health.ec.europa.eu/",
+    status: "Reviewed",
+    impactLevel: "Medium",
+    confidence: "High",
+    summary: [
+      "European Commission proposed a further staged extension of MDR transition periods for legacy Class III devices.",
+      "Manufacturers must submit MDR applications by defined milestones to benefit from the extension.",
+      "Notified body capacity constraints cited as the primary rationale.",
+      "In-vitro diagnostic regulation (IVDR) transition timelines are addressed in parallel.",
+      "The proposal does not change substantive safety or performance requirements.",
+      "Adoption is expected in Q4 2026 following co-legislator negotiation.",
+    ],
+    impactAreas: [
+      {
+        area: "Regulatory Compliance",
+        evidence: "Direct evidence",
+        note: "The proposal directly changes timing and documentation requirements for CE-marked medical devices.",
+      },
+      {
+        area: "Diagnostics",
+        evidence: "Direct evidence",
+        note: "IVDR-scope diagnostic devices are explicitly covered.",
+      },
+      {
+        area: "Medical Imaging",
+        evidence: "Reasonable inference",
+        note: "Class III imaging modalities such as interventional and image-guided therapy devices fall under MDR.",
+      },
+      {
+        area: "Advanced Therapies",
+        evidence: "Reasonable inference",
+        note: "Interventional systems in the Advanced Therapies business are subject to MDR obligations.",
+      },
+      {
+        area: "Market Access",
+        evidence: "Reasonable inference",
+        note: "Extended transitions reduce short-term market-access risk for legacy portfolios.",
+      },
+    ],
+    reasoning: [
+      "Siemens Healthineers publicly sells Class III interventional and diagnostic devices in the EU.",
+      "The Annual Report references ongoing MDR/IVDR transition activities across business units.",
+      "The change is procedural and timing-oriented rather than a new substantive requirement.",
+    ],
+    executiveMessage:
+      "Moderate impact, net positive on timing. Regulatory Affairs should confirm the internal MDR/IVDR portfolio plan remains aligned with the revised milestones.",
+    impactRationale:
+      "Regulation directly governs the CE-marking pathway for products the company publicly sells in the EU.",
+    confidenceRationale:
+      "High confidence: the regulatory scope directly maps to publicly disclosed product portfolios and the company's existing MDR/IVDR programme.",
+    stakeholders: ["Regulatory Affairs", "Compliance", "Business Unit Leadership", "Legal"],
+    recommendedActions: [
+      "Notify Regulatory Affairs and confirm milestone alignment.",
+      "Assess regulatory implications for legacy Class III portfolio.",
+      "Continue monitoring co-legislator negotiations.",
+    ],
+    reviewedAt: "2026-07-19T10:00:00Z",
+  },
+  {
+    id: "alt-004",
+    title: "WHO declares Public Health Emergency of International Concern over cross-border outbreak",
+    country: "Global",
+    region: "Global",
+    category: "Healthcare Regulation",
+    publicationDate: "2026-07-14T18:00:00Z",
+    sourceName: "World Health Organization",
+    sourceLogo: "W",
+    sourceUrl: "https://www.who.int/",
+    status: "New",
+    impactLevel: "Medium",
+    confidence: "Medium",
+    summary: [
+      "WHO Emergency Committee declared a PHEIC in response to a rapidly spreading respiratory pathogen.",
+      "Temporary Recommendations include enhanced diagnostic surveillance and cross-border coordination.",
+      "Member states are urged to scale diagnostic testing capacity and reporting infrastructure.",
+      "The declaration does not impose trade restrictions but signals elevated public health procurement.",
+      "Historical PHEICs have driven short-term surges in imaging and diagnostics demand.",
+      "Duration and geographic scope will be reassessed in 3 months.",
+    ],
+    impactAreas: [
+      {
+        area: "Diagnostics",
+        evidence: "Reasonable inference",
+        note: "PHEIC declarations historically increase public procurement of diagnostic testing platforms.",
+      },
+      {
+        area: "Medical Imaging",
+        evidence: "Reasonable inference",
+        note: "Respiratory outbreaks typically raise demand for chest CT and mobile imaging.",
+      },
+      {
+        area: "Sales",
+        evidence: "Reasonable inference",
+        note: "Country teams may see accelerated tender activity in affected regions.",
+      },
+      {
+        area: "Country Operations",
+        evidence: "Reasonable inference",
+        note: "Local operations in affected countries may need to adjust service and delivery cadence.",
+      },
+      {
+        area: "Supply Chain",
+        evidence: "Reasonable inference",
+        note: "Diagnostic reagent and consumable supply chains may face surge demand.",
+      },
+    ],
+    reasoning: [
+      "Siemens Healthineers publicly operates a diagnostics business and provides imaging equipment used in respiratory conditions.",
+      "Past PHEICs (COVID-19, mpox) correlated with elevated diagnostics and imaging demand as documented in public financial disclosures.",
+      "No specific pathogen exposure is disclosed; effect depends on outbreak trajectory.",
+    ],
+    executiveMessage:
+      "Moderate impact with upside potential. Country teams and Diagnostics leadership should prepare for accelerated public procurement in affected geographies.",
+    impactRationale:
+      "Historical analogues show measurable but time-limited demand shifts in diagnostics and imaging following PHEIC declarations.",
+    confidenceRationale:
+      "Medium confidence: the demand pattern is well-established, but magnitude depends on outbreak progression which is not yet known.",
+    stakeholders: [
+      "Government Affairs",
+      "Business Unit Leadership",
+      "Country Management",
+      "Regulatory Affairs",
+    ],
+    recommendedActions: [
+      "Contact Country Management in affected regions.",
+      "Notify Diagnostics and Imaging business unit leadership.",
+      "Continue monitoring WHO situation reports.",
+    ],
+  },
+  {
+    id: "alt-005",
+    title: "India mandates local manufacturing quotas for high-value medical devices in public tenders",
+    country: "India",
+    region: "Asia-Pacific",
+    category: "Public Procurement",
+    publicationDate: "2026-07-12T11:20:00Z",
+    sourceName: "Ministry of Health and Family Welfare",
+    sourceLogo: "I",
+    sourceUrl: "https://mohfw.gov.in/",
+    status: "New",
+    impactLevel: "High",
+    confidence: "High",
+    summary: [
+      "Ministry issued a notification setting local value-add thresholds for public procurement of high-value medical devices.",
+      "Class II and III devices above INR 10 crore require minimum local value addition rising over five years.",
+      "Preference margins granted to Class I local suppliers in public tenders.",
+      "Enforcement covers central and state government hospitals plus PSU healthcare buyers.",
+      "The move extends the 'Make in India' PPP-MII framework to specialised medical devices.",
+      "Foreign OEMs can qualify by increasing local content or partnering with local manufacturers.",
+    ],
+    impactAreas: [
+      {
+        area: "Market Access",
+        evidence: "Direct evidence",
+        note: "Local content thresholds directly govern eligibility for public tenders in the affected classes.",
+      },
+      {
+        area: "Manufacturing",
+        evidence: "Reasonable inference",
+        note: "Siemens Healthineers publicly operates a manufacturing footprint in India that may need scaling.",
+      },
+      {
+        area: "Country Operations",
+        evidence: "Direct evidence",
+        note: "India country business is directly subject to the new procurement framework.",
+      },
+      {
+        area: "Sales",
+        evidence: "Direct evidence",
+        note: "Public tender pipeline in India is directly affected.",
+      },
+      {
+        area: "Procurement",
+        evidence: "Reasonable inference",
+        note: "Local sourcing depth will need to be increased to meet value-add thresholds.",
+      },
+    ],
+    reasoning: [
+      "Siemens Healthineers publicly operates manufacturing and R&D activities in India.",
+      "India is publicly cited as a growth market with expanding local footprint.",
+      "Public tender share is a material component of India revenue in this segment.",
+    ],
+    executiveMessage:
+      "High impact on India market access. Country management should accelerate local value-add investments and evaluate partnership options.",
+    impactRationale:
+      "The notification directly determines eligibility to compete in publicly funded procurement, a disclosed material channel in India.",
+    confidenceRationale:
+      "High confidence: policy scope maps directly to publicly disclosed India operations and tender activity.",
+    stakeholders: [
+      "Country Management",
+      "Business Unit Leadership",
+      "Manufacturing",
+      "Procurement",
+      "Government Affairs",
+    ],
+    recommendedActions: [
+      "Contact Country Management India for tender pipeline review.",
+      "Escalate to Executive Leadership on local value-add investment plan.",
+      "Coordinate with Manufacturing on India footprint expansion.",
+      "Engage Government Affairs on transition arrangements.",
+    ],
+  },
+  {
+    id: "alt-006",
+    title: "US Section 301 tariff review proposes duties on selected imaging and diagnostic equipment",
+    country: "United States",
+    region: "North America",
+    category: "Trade Policy",
+    publicationDate: "2026-07-11T15:45:00Z",
+    sourceName: "USTR",
+    sourceLogo: "U",
+    sourceUrl: "https://ustr.gov/",
+    status: "Under Review",
+    impactLevel: "Medium",
+    confidence: "Medium",
+    summary: [
+      "USTR published a proposed modification to Section 301 tariffs affecting selected medical equipment HTS codes.",
+      "Some imaging and diagnostic categories are included in a proposed 25% duty tier.",
+      "Public consultation and hearing window open for 45 days.",
+      "The proposal follows a broader review of strategic industries and supply-chain resilience.",
+      "Exclusion process available for critical healthcare inputs.",
+      "Final determination expected within 6 months of publication.",
+    ],
+    impactAreas: [
+      {
+        area: "International Trade",
+        evidence: "Direct evidence",
+        note: "Duties directly govern import cost of listed HTS codes.",
+      },
+      {
+        area: "Sales",
+        evidence: "Reasonable inference",
+        note: "US-market pricing and competitive positioning could shift depending on final HTS scope.",
+      },
+      {
+        area: "Manufacturing",
+        evidence: "Reasonable inference",
+        note: "Sourcing decisions and US-based production could be reassessed depending on final tariff scope.",
+      },
+      {
+        area: "Supply Chain",
+        evidence: "Reasonable inference",
+        note: "Cross-border flows to US customers may need rerouting through non-affected sourcing.",
+      },
+    ],
+    reasoning: [
+      "Siemens Healthineers publicly sells imaging and diagnostic equipment in the US market.",
+      "The company operates manufacturing facilities in both the US and Europe with cross-border flows.",
+      "Final HTS scope has not been fixed; only proposed categories are public.",
+    ],
+    executiveMessage:
+      "Moderate impact pending final HTS scope. Legal and Government Affairs should participate in the consultation and prepare exclusion filings if warranted.",
+    impactRationale:
+      "The proposed duties directly cover categories that overlap with the company's publicly disclosed US portfolio.",
+    confidenceRationale:
+      "Medium confidence: the direction is clear, but specific HTS codes and exclusions are not yet final.",
+    stakeholders: [
+      "Government Affairs",
+      "Legal",
+      "Business Unit Leadership",
+      "Global Supply Chain",
+    ],
+    recommendedActions: [
+      "File comments in the USTR consultation via Government Affairs.",
+      "Assess exclusion eligibility with Legal.",
+      "Review supplier exposure and US-import flows.",
+      "Continue monitoring the final determination.",
+    ],
+  },
+  {
+    id: "alt-007",
+    title: "Netherlands extends lithography export licensing to additional destinations",
+    country: "Netherlands",
+    region: "Europe",
+    category: "Export Controls",
+    publicationDate: "2026-07-09T09:00:00Z",
+    sourceName: "Dutch Ministry of Foreign Affairs",
+    sourceLogo: "N",
+    sourceUrl: "https://www.government.nl/",
+    status: "Reviewed",
+    impactLevel: "Low",
+    confidence: "Medium",
+    summary: [
+      "Dutch authorities extended export licence requirements for advanced lithography equipment.",
+      "The measure aligns with US and Japanese controls on semiconductor manufacturing tools.",
+      "Effect on medical device sector is indirect: no medical devices are named.",
+      "Global semiconductor foundry capacity may be affected in the medium term.",
+      "Licence review targets 30-day decisions in most cases.",
+      "Alignment with allied controls suggests durable multilateral framework.",
+    ],
+    impactAreas: [
+      {
+        area: "Semiconductors",
+        evidence: "Direct evidence",
+        note: "The measure controls tools used to make advanced semiconductors.",
+      },
+      {
+        area: "Components",
+        evidence: "Speculation",
+        note: "Very-long-term downstream effect on chip availability is plausible but not established for medical devices.",
+      },
+    ],
+    reasoning: [
+      "The regulation targets equipment used upstream in semiconductor foundries.",
+      "Siemens Healthineers uses semiconductors in devices, but no direct product line is named.",
+      "Downstream effects would depend on foundry capacity shifts over multiple years.",
+    ],
+    executiveMessage:
+      "Low direct impact. Continue monitoring; no immediate action required beyond general semiconductor supply awareness.",
+    impactRationale:
+      "The measure regulates upstream tooling several steps removed from finished medical devices.",
+    confidenceRationale:
+      "Medium confidence on the low-impact assessment: the causal chain to medical devices is long and depends on multi-year foundry decisions.",
+    stakeholders: ["Government Affairs", "Procurement"],
+    recommendedActions: ["Continue monitoring", "No immediate action required"],
+    reviewedAt: "2026-07-15T08:00:00Z",
+  },
+  {
+    id: "alt-008",
+    title: "New EU cybersecurity requirements for medical devices under NIS2 and MDR interplay",
+    country: "European Union",
+    region: "Europe",
+    category: "Cybersecurity",
+    publicationDate: "2026-07-08T13:10:00Z",
+    sourceName: "ENISA",
+    sourceLogo: "E",
+    sourceUrl: "https://www.enisa.europa.eu/",
+    status: "Under Review",
+    impactLevel: "Medium",
+    confidence: "High",
+    summary: [
+      "ENISA guidance clarifies overlap between NIS2, the Cyber Resilience Act and MDR for medical devices.",
+      "Manufacturers must document security-by-design across the device lifecycle.",
+      "Vulnerability disclosure and coordinated response processes are mandated.",
+      "Software Bills of Materials (SBOM) required for regulated medical devices.",
+      "Incident reporting deadlines aligned with NIS2 obligations.",
+      "Effective enforcement begins Q1 2027.",
+    ],
+    impactAreas: [
+      {
+        area: "Regulatory Compliance",
+        evidence: "Direct evidence",
+        note: "Guidance directly informs how medical device manufacturers must comply with EU cybersecurity law.",
+      },
+      {
+        area: "Digital Health",
+        evidence: "Reasonable inference",
+        note: "Cloud-connected and AI-enabled devices fall under the strongest obligations.",
+      },
+      {
+        area: "Medical Imaging",
+        evidence: "Reasonable inference",
+        note: "Networked imaging systems require SBOMs and coordinated disclosure processes.",
+      },
+      {
+        area: "Diagnostics",
+        evidence: "Reasonable inference",
+        note: "Diagnostics platforms with connectivity face equivalent obligations.",
+      },
+    ],
+    reasoning: [
+      "Siemens Healthineers publicly sells connected imaging, diagnostics and digital health products across the EU.",
+      "Cybersecurity of medical devices is repeatedly identified as a strategic focus in public disclosures.",
+      "SBOM and vulnerability disclosure are technical obligations that map directly to product engineering.",
+    ],
+    executiveMessage:
+      "Moderate impact with clear compliance path. Regulatory Affairs and Product Security should confirm SBOM readiness across the EU-marketed portfolio.",
+    impactRationale:
+      "The guidance directly governs the cybersecurity obligations for products the company publicly markets in the EU.",
+    confidenceRationale:
+      "High confidence: obligations are explicit and map to publicly disclosed product categories.",
+    stakeholders: [
+      "Regulatory Affairs",
+      "Compliance",
+      "Legal",
+      "Business Unit Leadership",
+    ],
+    recommendedActions: [
+      "Notify Regulatory Affairs and Product Security teams.",
+      "Assess regulatory implications for SBOM programme.",
+      "Continue monitoring ENISA follow-up guidance.",
+    ],
+  },
+  {
+    id: "alt-009",
+    title: "Russia sanctions package widens restrictions on dual-use medical technology exports",
+    country: "European Union",
+    region: "Europe",
+    category: "Sanctions",
+    publicationDate: "2026-07-07T10:00:00Z",
+    sourceName: "Official Journal of the EU",
+    sourceLogo: "E",
+    sourceUrl: "https://eur-lex.europa.eu/",
+    status: "New",
+    impactLevel: "Medium",
+    confidence: "High",
+    summary: [
+      "New EU sanctions package expands the list of dual-use technologies restricted for export to Russia.",
+      "Some advanced imaging and laboratory equipment components fall under the widened scope.",
+      "Humanitarian exceptions preserved for essential medical devices.",
+      "Enforcement obligations extend to distributors and service partners.",
+      "Compliance guidance issued for medical technology companies.",
+      "Enters into force 30 days after publication.",
+    ],
+    impactAreas: [
+      {
+        area: "International Trade",
+        evidence: "Direct evidence",
+        note: "The sanctions directly restrict export of listed components to Russia.",
+      },
+      {
+        area: "Country Operations",
+        evidence: "Reasonable inference",
+        note: "Any residual service or spare-parts activity in Russia must be reassessed.",
+      },
+      {
+        area: "Regulatory Compliance",
+        evidence: "Direct evidence",
+        note: "The company must ensure controls against listed items in exports and service.",
+      },
+      {
+        area: "Sales",
+        evidence: "Reasonable inference",
+        note: "Legacy service revenue in Russia may be affected.",
+      },
+    ],
+    reasoning: [
+      "Siemens Healthineers publicly disclosed a wind-down of new business in Russia; residual service scope remains.",
+      "Dual-use scope explicitly names categories overlapping with medical imaging.",
+      "EU sanctions apply to EU-headquartered companies with global effect.",
+    ],
+    executiveMessage:
+      "Moderate impact confined to residual Russia exposure. Compliance and Legal should confirm no restricted items flow through service or spare-parts channels.",
+    impactRationale:
+      "Direct legal restriction on listed items intersects with the company's EU-anchored operations.",
+    confidenceRationale:
+      "High confidence: legal text is explicit and jurisdiction of application is clear.",
+    stakeholders: ["Compliance", "Legal", "Government Affairs", "Global Supply Chain"],
+    recommendedActions: [
+      "Coordinate with Compliance and Legal on export screening.",
+      "Review residual Russia service and spare-parts activity.",
+      "Continue monitoring exceptions and clarifications.",
+    ],
+  },
+  {
+    id: "alt-010",
+    title: "EU PFAS restriction proposal advances with specific exemption analysis for medical devices",
+    country: "European Union",
+    region: "Europe",
+    category: "Environmental Regulation",
+    publicationDate: "2026-07-05T08:00:00Z",
+    sourceName: "ECHA",
+    sourceLogo: "E",
+    sourceUrl: "https://echa.europa.eu/",
+    status: "Under Review",
+    impactLevel: "Medium",
+    confidence: "Medium",
+    summary: [
+      "ECHA committees published updated opinions on the universal PFAS restriction proposal.",
+      "Medical devices considered under a specific derogation track with defined transition periods.",
+      "Applicability to fluoropolymer components (tubing, seals, coatings) remains under review.",
+      "Industry consultation window reopened for supplementary data.",
+      "Restriction entry into force earliest 2027, with staggered sector timelines.",
+      "Final decision requires REACH committee vote.",
+    ],
+    impactAreas: [
+      {
+        area: "Regulatory Compliance",
+        evidence: "Direct evidence",
+        note: "The proposal directly regulates a broad class of materials used in medical devices.",
+      },
+      {
+        area: "Components",
+        evidence: "Reasonable inference",
+        note: "Fluoropolymer components are widely used across medical device categories.",
+      },
+      {
+        area: "Manufacturing",
+        evidence: "Reasonable inference",
+        note: "Substitution work and process changes may be required in affected product lines.",
+      },
+      {
+        area: "Supply Chain",
+        evidence: "Reasonable inference",
+        note: "Suppliers of PFAS-containing components will need alternatives or derogations.",
+      },
+      {
+        area: "Advanced Therapies",
+        evidence: "Speculation",
+        note: "Some interventional devices may include PFAS-containing components, though scope not yet fixed.",
+      },
+    ],
+    reasoning: [
+      "PFAS restriction has been publicly identified as a material regulatory topic by medical device industry associations.",
+      "Siemens Healthineers Sustainability Report identifies substance regulation as an ongoing focus.",
+      "The derogation for medical devices remains under active review.",
+    ],
+    executiveMessage:
+      "Moderate potential impact contingent on derogation scope. Regulatory Affairs and Sustainability should monitor and align substitution roadmap.",
+    impactRationale:
+      "Restriction covers a broad materials class used across medical device components; direct engineering implications likely.",
+    confidenceRationale:
+      "Medium confidence: policy trajectory is clear, but the medical device derogation shape and timeline are not yet final.",
+    stakeholders: [
+      "Regulatory Affairs",
+      "Compliance",
+      "Business Unit Leadership",
+      "Global Supply Chain",
+    ],
+    recommendedActions: [
+      "Notify Regulatory Affairs and Sustainability teams.",
+      "Assess regulatory implications with Legal.",
+      "Continue monitoring the derogation track.",
+      "Engage in industry consultation via Government Affairs.",
+    ],
+  },
+  {
+    id: "alt-011",
+    title: "German coalition proposes new industrial policy framework for critical medical technology",
+    country: "Germany",
+    region: "Europe",
+    category: "Industrial Policy",
+    publicationDate: "2026-07-04T07:30:00Z",
+    sourceName: "Handelsblatt",
+    sourceLogo: "H",
+    sourceUrl: "https://www.handelsblatt.com/",
+    status: "New",
+    impactLevel: "Low",
+    confidence: "Low",
+    summary: [
+      "Coalition parties floated a strategy paper on critical medical technology supply resilience.",
+      "Proposals include targeted incentives for domestic manufacturing of critical inputs.",
+      "R&D tax credit expansion contemplated for health technology.",
+      "Public procurement preferences under discussion for European suppliers.",
+      "Paper is a discussion document, not a legislative proposal.",
+      "Public consultation may follow depending on political prioritisation.",
+    ],
+    impactAreas: [
+      {
+        area: "Manufacturing",
+        evidence: "Speculation",
+        note: "Potentially favourable if incentives materialise for domestic production.",
+      },
+      {
+        area: "Research & Development",
+        evidence: "Speculation",
+        note: "Broader R&D incentives could support innovation activities.",
+      },
+      {
+        area: "Market Access",
+        evidence: "Speculation",
+        note: "Preference schemes could favour European headquartered suppliers.",
+      },
+    ],
+    reasoning: [
+      "Siemens Healthineers is headquartered in Germany and disclosed as a large medical technology employer.",
+      "The document is a coalition paper, not a formal proposal; effect is speculative.",
+      "No specific companies or products named in the paper.",
+    ],
+    executiveMessage:
+      "Low near-term impact. Government Affairs may monitor and engage informally as the policy develops.",
+    impactRationale:
+      "Speculative because the document is a coalition discussion paper without legislative status.",
+    confidenceRationale:
+      "Low confidence because the underlying policy proposal is not yet formalised and specifics remain undefined.",
+    stakeholders: ["Government Affairs", "Executive Leadership"],
+    recommendedActions: ["Continue monitoring", "Inform Government Affairs"],
+  },
+  {
+    id: "alt-012",
+    title: "Brazil ANVISA harmonises medical device registration with IMDRF good regulatory practice",
+    country: "Brazil",
+    region: "Latin America",
+    category: "Medical Device Regulation",
+    publicationDate: "2026-07-02T12:00:00Z",
+    sourceName: "ANVISA",
+    sourceLogo: "A",
+    sourceUrl: "https://www.gov.br/anvisa/",
+    status: "New",
+    impactLevel: "Low",
+    confidence: "High",
+    summary: [
+      "ANVISA published a resolution harmonising registration processes with IMDRF guidance.",
+      "Dossier requirements aligned with international good regulatory practice.",
+      "Simplified pathway available for devices already approved by reference authorities.",
+      "Transition period of 18 months for legacy registrations.",
+      "No changes to substantive safety and performance requirements.",
+      "Expected to reduce time-to-market for foreign-manufactured devices.",
+    ],
+    impactAreas: [
+      {
+        area: "Market Access",
+        evidence: "Direct evidence",
+        note: "Regulation directly reduces time-to-market barriers in Brazil.",
+      },
+      {
+        area: "Regulatory Compliance",
+        evidence: "Direct evidence",
+        note: "Registration processes for Brazil directly change.",
+      },
+      {
+        area: "Country Operations",
+        evidence: "Reasonable inference",
+        note: "Brazil country teams benefit from streamlined pathway.",
+      },
+    ],
+    reasoning: [
+      "Siemens Healthineers publicly sells medical devices in Brazil.",
+      "Simplified pathways for reference-authority approvals structurally benefit multinational OEMs.",
+      "The change is procedural and generally favourable.",
+    ],
+    executiveMessage:
+      "Low impact, net positive for Brazil market access. No urgent action required beyond internal awareness.",
+    impactRationale:
+      "The change reduces regulatory friction for products the company publicly registers in Brazil.",
+    confidenceRationale:
+      "High confidence because ANVISA guidance is explicit and directly maps to disclosed operations in Brazil.",
+    stakeholders: ["Regulatory Affairs", "Country Management", "Business Unit Leadership"],
+    recommendedActions: ["Notify Regulatory Affairs Brazil", "No immediate action required"],
+  },
+];
+
+export const CATEGORIES = [
+  "Export Controls",
+  "Sanctions",
+  "Trade Policy",
+  "Healthcare Regulation",
+  "Medical Device Regulation",
+  "Government Policy",
+  "Industrial Policy",
+  "Supply Chain",
+  "Political Development",
+  "Cybersecurity",
+  "Public Procurement",
+  "Environmental Regulation",
+] as const;
+
+export const REGIONS = [
+  "Global",
+  "Europe",
+  "North America",
+  "Asia-Pacific",
+  "Latin America",
+  "Middle East & Africa",
+] as const;
