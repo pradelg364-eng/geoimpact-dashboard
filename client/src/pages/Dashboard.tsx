@@ -40,6 +40,9 @@ export default function Dashboard() {
               <span className="text-xs text-muted-foreground hidden sm:inline">
                 Government Affairs Intelligence
               </span>
+              <span className="text-[11px] text-muted-foreground/70 hidden md:inline">
+                · Designed by Nine Pradel with Perplexity
+              </span>
             </div>
           </div>
           <div className="hidden md:flex items-center gap-2 pl-4 border-l border-border">
